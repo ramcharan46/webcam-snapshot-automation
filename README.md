@@ -1,4 +1,4 @@
-# Webcam Snapshot Automation
+# Webcam Snapshot Automation — PRO-C102
 
 Two Python exercises for taking a webcam snapshot with OpenCV. [code.py](code.py) captures a frame from the default camera and saves it as `newpic1.jpg`. [abc.py](abc.py) is a separate experiment that saves PNGs and sends them to Dropbox.
 
